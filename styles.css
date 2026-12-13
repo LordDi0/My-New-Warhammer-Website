@@ -1,0 +1,165 @@
+@charset "utf-8";
+
+/* basic order */
+body, div, footer, h1, h2, header, html, img, li, nav, p, section, ul {
+   margin: 0;
+   padding: 0;
+   vertical-align: baseline;
+   box-sizing: border-box;
+}
+
+nav ul {
+   list-style: none;
+}
+
+nav a {
+   text-decoration: none;
+   display: block;
+}
+
+/* main body stuff */
+html {
+   background-color: rgb(35, 36, 35);
+   font-family: "Times New Roman", Times, serif;
+}
+
+body {
+   margin: 0 auto;
+   width: 90%;
+   max-width: 1080px;
+   min-width: 640px;
+   background-color: rgb(67, 69, 67);
+}
+
+body > header > img {
+   display: block;
+   width: 100%;
+}
+
+/* page navigation */
+nav.horizontalNavigation li {
+   float: left;
+   width: 33.33%;
+}
+
+nav.horizontalNavigation a {
+   background-color: rgb(22, 43, 18);
+   color: rgb(255, 230, 8);
+   font-size: 1em;
+   line-height: 1.8em;
+   text-align: center;
+}
+
+nav.horizontalNavigation a:hover,
+nav.horizontalNavigation a:active {
+   background-color: rgb(255, 230, 8);
+   color: rgb(22, 43, 18);
+}
+
+/* Columns */
+section#leftColumn {
+   clear: left;
+   float: left;
+   padding: 1.5em;
+   width: 33%;
+}
+
+section#leftColumn p {
+   color: rgb(255, 230, 8);
+   font-size: 1.4em;
+   line-height: 1.6em;
+   margin-bottom: 1em;
+}
+
+section#rightColumn {
+   float: left;
+   width: 67%;
+}
+
+section#rightColumn img {
+   display: block;
+   width: 100%;
+}
+
+/* image grid */
+.grid-4x4 {
+   clear: left;
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 10px;
+   width: 100%;
+   min-width: 0%;
+   padding: 10px 0;
+}
+
+.grid-4x4 img {
+   width: 100%;
+   height: auto;
+   aspect-ratio: 1 / 1;
+   object-fit: cover;
+   display: block;
+}
+
+.text-columns {
+   clear: left;
+   display: grid;
+   grid-template-columns: 1fr;
+   width: 100%;
+}
+
+.text {
+   padding: 1.5em;
+   color: rgb(255, 255,255);
+   border-bottom: 3px solid rgb(0, 0, 0);
+}
+
+.text:last-child {
+   border-right: none;
+}
+
+.text h2 {
+   font-size: 1.4em;
+   margin-bottom: 0.6em;
+   border-bottom: 2px solid rgb(0, 0, 0);
+   padding-bottom: 0.3em;
+}
+
+.text p {
+   font-size: 1.1em;
+   line-height: 1.6em;
+   margin-bottom: 1em;
+}
+
+footer {
+   clear: both;
+   background-color: rgb(14, 56, 6);
+   color: rgb(255, 255, 255);
+   font-size: 0.9em;
+   padding: 1em 0;
+}
+
+footer h1 {
+   font-size: 1.1em;
+   font-weight: normal;
+   letter-spacing: 0.2em;
+   margin: 0 0 0.5em 1em;
+}
+
+/*foot links */
+nav.verticalNavigation ul {
+   margin-left: 1em;
+   line-height: 2em;
+}
+
+nav.verticalNavigation a {
+   color: rgb(255, 255, 255);
+   text-align: left;
+}
+
+nav.verticalNavigation a:hover,
+nav.verticalNavigation a:active {
+   text-decoration: underline;
+}
+
+
+
